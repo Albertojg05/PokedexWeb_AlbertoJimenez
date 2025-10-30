@@ -1,0 +1,126 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 30 oct 2025, 00:49:53
+    Author     : Alberto Jimenez
+*/
+:root {
+    --color-principal: #cc0000;
+    --color-fondo-pagina: #f4f4f4;
+    --color-fondo-caja: #ffffff;
+    --color-borde: #ccc;
+    --color-texto-claro: #ffffff;
+    --color-texto-oscuro: #333;
+    --color-texto-gris: #777;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: var(--color-fondo-pagina);
+    color: var(--color-texto-oscuro);
+    margin: 20px;
+}
+
+.container {
+    width: 80%; 
+    margin: auto;
+    background-color: var(--color-fondo-caja);
+    border: 1px solid var(--color-borde);
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: var(--color-principal);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="url"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--color-borde);
+    box-sizing: border-box;
+}
+
+.btn-submit {
+    display: block;
+    width: fit-content;
+    padding: 10px 20px; 
+    background-color: var(--color-principal);
+    color: var(--color-texto-claro);
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    margin: 15px auto 0 auto; 
+}
+
+.pokedex-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.pokedex-table th,
+.pokedex-table td {
+    border: 1px solid var(--color-borde);
+    padding: 8px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.pokedex-table th {
+    background-color: var(--color-fondo-pagina);
+}
+
+.pokemon-img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain; 
+}
+
+.empty-message {
+    text-align: center;
+    color: var(--color-texto-gris);
+    margin-top: 20px;
+}
+
+@media (max-width: 450px) {
+
+    body {
+        margin: 10px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .pokedex-table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .pokemon-img {
+        width: 50px;
+        height: 50px;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+}
